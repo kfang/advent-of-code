@@ -3,10 +3,11 @@ package main
 import (
 	"fmt"
 	"os"
-	"sort"
 	"path/filepath"
+	"sort"
 
 	"advent-of-code/days/day01"
+	"advent-of-code/days/day02"
 )
 
 type Day struct {
@@ -18,6 +19,7 @@ type Day struct {
 // Register each day here as you write it.
 var days = map[string]Day{
 	"01": {"Day 1", day01.PartOne, day01.PartTwo},
+	"02": {"Day 2", day02.PartOne, day02.PartTwo},
 }
 
 func runDay(dayArg string) bool {
