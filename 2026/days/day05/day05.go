@@ -106,7 +106,7 @@ func PartOne(input string) string {
 	}
 
 	total := 0
-	for k, _ := range seen {
+	for k := range seen {
 		total += k
 	}
 	return strconv.Itoa(total)
@@ -139,7 +139,7 @@ func PartTwo(input string) string {
 	}
 
 	total := 0
-	for k, _ := range seen {
+	for k := range seen {
 		total += k
 	}
 	return strconv.Itoa(total)
