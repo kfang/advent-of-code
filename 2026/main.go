@@ -12,6 +12,7 @@ import (
 	"advent-of-code/days/day04"
 	"advent-of-code/days/day05"
 	"advent-of-code/days/day06"
+	"advent-of-code/days/day07"
 )
 
 type Day struct {
@@ -28,6 +29,7 @@ var days = map[string]Day{
 	"04": {"Day 4", day04.PartOne, day04.PartTwo},
 	"05": {"Day 5", day05.PartOne, day05.PartTwo},
 	"06": {"Day 6", day06.PartOne, day06.PartTwo},
+	"07": {"Day 7", day07.PartOne, day07.PartTwo},
 }
 
 func runDay(dayArg string) bool {
